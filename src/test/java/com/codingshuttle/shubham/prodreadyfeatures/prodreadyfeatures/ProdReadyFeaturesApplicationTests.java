@@ -22,7 +22,7 @@ class ProdReadyFeaturesApplicationTests {
     @Test
     @Order(1)
     void createNewEmployeeTest() {
-        EmployeeDTO employeeDTO = new EmployeeDTO(null, "Shubham", "shubham@gmail.com", 2, "USER", 90000.00, LocalDate.of(2026, 1, 1), true);
+        EmployeeDTO employeeDTO = new EmployeeDTO(null, "Shubham", "shubham@gmail.com", 22, "USER", 90000.00, LocalDate.of(2026, 1, 1), true);
         EmployeeDTO savedEmployeeDTO = employeeClient.createNewEmployee(employeeDTO);
         System.out.println(savedEmployeeDTO);
     }
